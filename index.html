@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Product & cart Management </title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <section class="products">
+                <h3>Products</h3>
+
+                <div class="searchBar">
+                <input id="searchInput" type="text" placeholder="Search products..." />
+
+                <select id="categorySelect">
+                    <option value="">All</option>
+                </select>
+
+                </div>
+                <div id="productList"></div>
+            </section>
+
+            <section class="cart">
+                <h3>Cart</h3>
+
+                <div id="cartItems"></div>
+                <div id="totalAmount"></div>
+
+            </section>
+        </div>
+
+    <script src="script.js"></script>
+    </body>
+</html>
