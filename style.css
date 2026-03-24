@@ -1,11 +1,11 @@
 body {
-    width: 60%;
-    margin: auto;
-    align-items: center;
     background-color: #f6f7f9;
 }
 
 .container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px;
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 20px;

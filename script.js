@@ -76,7 +76,18 @@ function getFilteredProducts() {
 function renderProducts() {
   productListEl.innerHTML = "";
 
-  getFilteredProducts().forEach(p => {
+  const filtered = getFilteredProducts();
+
+  if (filtered.length === 0) {
+    productListEl.innerHTML = `
+      <p style="grid-column: span 2; text-align: center; color: red;">
+        No products found matching your search/filters criteria.
+      </p>
+    `;
+    return;
+  }
+
+  filtered.forEach(p => {
     const div = document.createElement("div");
     div.className = "product";
     div.innerHTML = `
@@ -87,7 +98,6 @@ function renderProducts() {
     productListEl.appendChild(div);
   });
 }
-
 
 // Cart functions
 function addToCart(id) {
